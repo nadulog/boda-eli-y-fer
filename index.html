@@ -381,6 +381,15 @@
   .btn-musica.visible { display: flex; }
   .btn-musica.pausada { opacity: .6; text-decoration: line-through; }
 
+  /* Distrito debajo de "Parroquia Sagrado Corazón" */
+  .distrito {
+    position: absolute; left: 0; right: 0; top: 67.9%;
+    transform: translateY(-50%);
+    text-align: center; line-height: 1;
+    font-size: 2.9cqw; letter-spacing: .42em; text-indent: .42em;
+    color: var(--cream); opacity: .92;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .cd.cambia { animation: none; }
   }
@@ -459,7 +468,8 @@
 
   <!-- 5. Ceremonia religiosa -->
   <section class="pieza" data-perch-zone="8,22,92,76">
-    <img src="assets/05-iglesia.jpg" alt="Ceremonia religiosa · Sábado 13 de febrero de 2027 · 17:15 hs · Parroquia Sagrado Corazón" loading="lazy">
+    <img src="assets/05-iglesia.jpg" alt="Ceremonia religiosa · Sábado 13 de febrero de 2027 · 17:15 hs · Parroquia Sagrado Corazón, Marquesado" loading="lazy">
+    <p class="distrito">MARQUESADO</p>
     <a class="hot" data-link="iglesia" target="_blank" rel="noopener" aria-label="Cómo llegar a la Parroquia Sagrado Corazón"
        style="left:26%; top:69.6%; width:48%; height:4.1%"></a>
   </section>
