@@ -381,6 +381,18 @@
   .btn-musica.visible { display: flex; }
   .btn-musica.pausada { opacity: .6; text-decoration: line-through; }
 
+  /* Itinerario: los momentos van como texto debajo de cada horario de la pieza */
+  .itin { list-style: none; }
+  .itin li {
+    position: absolute; left: 39.3%; right: 4%;
+    transform: translateY(-50%);
+    line-height: 1;
+    font-size: 4.25cqw; font-weight: 500; letter-spacing: .03em;
+    color: #ece3cb;
+    text-shadow: 0 .25cqw .5cqw rgba(30,34,16,.45);
+    white-space: nowrap;
+  }
+
   /* Distrito debajo de "Parroquia Sagrado Corazón" */
   .distrito {
     position: absolute; left: 0; right: 0; top: 67.9%;
@@ -488,7 +500,18 @@
 
   <!-- 8. Itinerario -->
   <section class="pieza sube" data-perch-zone="25,8,95,88">
-    <img src="assets/08-itinerario.jpg" alt="Itinerario: 17:15 llegada de invitados a la iglesia; 17:30 ingreso de la novia; 19:00 llegada al salón; 19:15 recepción; 20:30 ceremonia civil; 21:15 ingreso de invitados al salón; 21:30 ingreso de los novios; 21:45 plato principal; 22:30 postre; 23:30 vals; 00:00 inicio de la fiesta; 02:00 cotillón; 02:45 trasnoche; 04:30 fin de la fiesta" loading="lazy">
+    <img src="assets/08-itinerario.jpg" alt="Itinerario" loading="lazy">
+    <ol class="itin">
+      <li style="top:21.08%">Ceremonia religiosa</li>
+      <li style="top:28.63%">Recepción en salón</li>
+      <li style="top:36.17%">Ceremonia civil</li>
+      <li style="top:43.72%">Inicio de cena</li>
+      <li style="top:51.27%">Baile de recién casados</li>
+      <li style="top:58.81%">Fiesta</li>
+      <li style="top:66.36%">Cotillón</li>
+      <li style="top:73.91%">Trasnoche</li>
+      <li style="top:81.46%">Fin de la fiesta</li>
+    </ol>
   </section>
 
   <!-- 9. Dress code -->

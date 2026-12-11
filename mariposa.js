@@ -84,7 +84,7 @@
       list.forEach(function (p) { add(r.left + p[0] / 100 * r.width, r.top + p[1] / 100 * r.height); });
     });
     // textos vivos de la página (nombres de invitados, lugares, título de la galería, cuenta regresiva)
-    document.querySelectorAll(".inv-nombre, .inv-pases, .cd, .galeria h2, .galeria-sub").forEach(function (el) {
+    document.querySelectorAll(".inv-nombre, .inv-pases, .cd, .galeria h2, .galeria-sub, .itin li").forEach(function (el) {
       if (!el.textContent.trim()) return;
       var range = document.createRange();
       range.selectNodeContents(el);
